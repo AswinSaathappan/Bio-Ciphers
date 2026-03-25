@@ -1,0 +1,13 @@
+Test accuracy: 0.7
+
+              precision    recall  f1-score   support
+
+      animal     0.6471    0.5500    0.5946        20
+    bacteria     0.7000    0.7000    0.7000        20
+       human     0.6875    0.5500    0.6111        20
+       plant     0.5600    0.7000    0.6222        20
+       virus     0.9091    1.0000    0.9524        20
+
+    accuracy                         0.7000       100
+   macro avg     0.7007    0.7000    0.6961       100
+weighted avg     0.7007    0.7000    0.6961       100
